@@ -1,0 +1,29 @@
+extends base
+
+block content
+  section.page-head
+    div
+      p.kicker Кабінет
+      h1 Мої записи на тури
+
+  if cancelled
+    div.notice Запис скасовано.
+
+  if bookings.length
+    section.booking-list
+      each booking in bookings
+        - const tour = booking.tour;
+        - const cover = tour.coverImage && tour.coverImage.startsWith('http') ? tour.coverImage : `/img/tours/${tour.coverImage || 'default-tour.svg'}`;
+        article.booking-item
+          img(src=cover alt=tour.title)
+          div
+            h2
+              a(href=`/tours/${tour.slug}`)= tour.title
+            p #{tour.city} · #{tour.startDate.toLocaleDateString('uk-UA')} - #{tour.endDate.toLocaleDateString('uk-UA')}
+            strong #{tour.price} грн
+          form(action=`/bookings/${booking.id}/cancel` method='POST')
+            button.button.button-muted(type='submit') Скасувати
+  else
+    div.empty-state
+      h2 У тебе ще немає записів
+      p Вибери тур на головній сторінці і натисни "Записатися".

@@ -1,0 +1,65 @@
+extends base
+
+block content
+  section.page-head
+    div
+      p.kicker Маркетплейс турів
+      h1 Знайди тур або додай свій як автор
+    if user && (user.role === 'author' || user.role === 'admin')
+      a.button.button-primary(href='/author/tours/new') Додати тур
+
+  section.filters
+    form.filter-form(action='/' method='GET')
+      label
+        span Пошук
+        input(type='search' name='search' value=(query.search || '') placeholder='Карпати, Львів, море...')
+      label
+        span Місто/регіон
+        input(type='text' name='city' value=(query.city || '') placeholder='Наприклад, Львів')
+      label
+        span Макс. ціна
+        input(type='number' name='maxPrice' min='0' value=(query.maxPrice || '') placeholder='5000')
+      label
+        span Дата від
+        input(type='date' name='fromDate' value=(query.fromDate || ''))
+      label
+        span Складність
+        select(name='difficulty')
+          option(value='' selected=!query.difficulty) Будь-яка
+          option(value='easy' selected=query.difficulty === 'easy') Легка
+          option(value='medium' selected=query.difficulty === 'medium') Середня
+          option(value='hard' selected=query.difficulty === 'hard') Складна
+      button(type='submit') Фільтрувати
+      a.button.button-muted(href='/') Скинути
+
+  section.tour-grid
+    if tours.length
+      each tour in tours
+        - const booked = bookedByTour[String(tour._id)] || 0;
+        - const available = Math.max(tour.maxGroupSize - booked, 0);
+        - const cover = tour.coverImage && tour.coverImage.startsWith('http') ? tour.coverImage : `/img/tours/${tour.coverImage || 'default-tour.svg'}`;
+        article.tour-card
+          a.tour-card-image(href=`/tours/${tour.slug}`)
+            img(src=cover alt=tour.title)
+          div.tour-card-body
+            div.tour-card-top
+              span.badge= tour.city
+              span.price #{tour.price} грн
+            h2
+              a(href=`/tours/${tour.slug}`)= tour.title
+            p= tour.summary
+            dl.tour-facts
+              div
+                dt Дати
+                dd #{tour.startDate.toLocaleDateString('uk-UA')} - #{tour.endDate.toLocaleDateString('uk-UA')}
+              div
+                dt Вік
+                dd #{tour.minAge}+
+              div
+                dt Місця
+                dd #{available} з #{tour.maxGroupSize}
+            a.button.button-full(href=`/tours/${tour.slug}`) Детальніше
+    else
+      div.empty-state
+        h2 Турів не знайдено
+        p Спробуй змінити фільтри або додати перший тур як автор.

@@ -1,0 +1,65 @@
+extends base
+
+block content
+  section.page-head
+    div
+      p.kicker Автор
+      h1 Додати тур
+
+  section.form-page.form-page-wide
+    form.form-card.form-card-wide(action='/author/tours' method='POST' enctype='multipart/form-data')
+      div.form-grid
+        label
+          span Назва туру
+          input(type='text' name='title' required minlength='5' maxlength='90' placeholder='Вікенд у Карпатах')
+        label
+          span Місто або регіон
+          input(type='text' name='city' required placeholder='Карпати')
+        label
+          span Ціна, грн
+          input(type='number' name='price' min='0' required placeholder='3500')
+        label
+          span Кількість місць
+          input(type='number' name='maxGroupSize' min='1' required placeholder='12')
+        label
+          span Дата початку
+          input(type='date' name='startDate' required)
+        label
+          span Дата завершення
+          input(type='date' name='endDate' required)
+        label
+          span Мінімальний вік
+          input(type='number' name='minAge' min='0' value='0')
+        label
+          span Складність
+          select(name='difficulty')
+            option(value='easy') Легка
+            option(value='medium') Середня
+            option(value='hard') Складна
+      label
+        span Короткий опис
+        input(type='text' name='summary' required maxlength='180' placeholder='Коротко, що буде в турі')
+      label
+        span Повний опис
+        textarea(name='description' rows='7' placeholder='Маршрут, що входить у ціну, що взяти з собою...')
+
+      div.form-grid
+        label
+          span Адреса старту
+          input(type='text' name='address' placeholder='Львів, головний вокзал')
+        label
+          span Latitude
+          input(type='number' name='latitude' step='any' placeholder='49.8397')
+        label
+          span Longitude
+          input(type='number' name='longitude' step='any' placeholder='24.0297')
+
+      div.form-grid
+        label
+          span Головне фото
+          input(type='file' name='coverImage' accept='image/*')
+        label
+          span Додаткові фото
+          input(type='file' name='images' accept='image/*' multiple)
+
+      button.button.button-primary.button-full(type='submit') Опублікувати тур

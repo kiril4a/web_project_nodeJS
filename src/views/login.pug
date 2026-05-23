@@ -1,0 +1,16 @@
+extends base
+
+block content
+  section.form-page
+    form.form-card(action='/login' method='POST')
+      h1 Вхід
+      label
+        span Email
+        input(type='email' name='email' required autocomplete='email' placeholder='user@tourmarket.local')
+      label
+        span Пароль
+        input(type='password' name='password' required autocomplete='current-password' placeholder='Мінімум 8 символів')
+      button.button.button-primary.button-full(type='submit') Увійти
+      p.form-note
+        | Немає акаунта? 
+        a(href='/signup') Зареєструватися

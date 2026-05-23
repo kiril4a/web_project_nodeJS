@@ -1,0 +1,30 @@
+extends base
+
+block content
+  section.form-page
+    form.form-card(action='/signup' method='POST')
+      h1 Реєстрація
+      label
+        span Ім'я
+        input(type='text' name='name' required autocomplete='name' placeholder='Твоє імʼя')
+      label
+        span Email
+        input(type='email' name='email' required autocomplete='email' placeholder='name@example.com')
+      label
+        span Роль
+        select(name='role' id='roleSelect')
+          option(value='user') Користувач
+          option(value='author') Автор турів
+      label#birthDateField
+        span Дата народження
+        input(type='date' name='birthDate')
+      label
+        span Пароль
+        input(type='password' name='password' required minlength='8' autocomplete='new-password')
+      label
+        span Повтор пароля
+        input(type='password' name='passwordConfirm' required minlength='8' autocomplete='new-password')
+      button.button.button-primary.button-full(type='submit') Створити акаунт
+      p.form-note
+        | Вже є акаунт? 
+        a(href='/login') Увійти

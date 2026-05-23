@@ -1,0 +1,218 @@
+
+> tourmarket@1.0.0 dev
+> nodemon src/server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/server.js`[39m
+TourMarket running on http://localhost:3000
+MongoDB connected
+[0mGET /api/v1/tours [32m200[0m 38.015 ms - 3229[0m
+[0mGET / [32m200[0m 392.291 ms - 4343[0m
+[0mGET / [32m200[0m 45.487 ms - -[0m
+[0mGET /css/styles.css [32m200[0m 3.151 ms - 8471[0m
+[0mGET /js/app.js [32m200[0m 2.905 ms - 473[0m
+[0mGET /img/tours/default-tour.svg [32m200[0m 1.096 ms - 453[0m
+[0mGET /favicon.ico [33m404[0m 13.765 ms - 1019[0m
+[0mGET /?search=%D0%BA%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D0%B8 [32m200[0m 39.442 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.443 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.819 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.555 ms - -[0m
+[0mGET /?search= [32m200[0m 27.831 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.449 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.624 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.393 ms - -[0m
+[0mGET /?search=&city=&maxPrice=&fromDate=&difficulty=hard [32m200[0m 32.701 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.555 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.483 ms - -[0m
+[0mGET /?search=&city=&maxPrice=&fromDate=&difficulty= [32m200[0m 32.364 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.724 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.373 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.528 ms - -[0m
+[0mGET /signup [32m200[0m 13.250 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.916 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.910 ms - -[0m
+[0mPOST /signup [36m302[0m 280.211 ms - 30[0m
+[0mGET / [32m200[0m 34.626 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.493 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.452 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.524 ms - -[0m
+[0mGET /me [32m200[0m 20.777 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.416 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.795 ms - -[0m
+[0mGET /me [36m304[0m 19.096 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.492 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.818 ms - -[0m
+[0mGET / [36m304[0m 28.446 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.365 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.432 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.439 ms - -[0m
+[0mGET /tours/kayaki-na-dnistri [32m200[0m 40.027 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.290 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.466 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.350 ms - -[0m
+[0mPOST /tours/6a11b7b40006f367d6b39573/register [33m403[0m 19.402 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.374 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.923 ms - -[0m
+[0mGET / [36m304[0m 30.640 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.533 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.188 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.379 ms - -[0m
+[0mPOST /logout [36m302[0m 3.466 ms - 30[0m
+[0mGET / [32m200[0m 30.116 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.116 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.493 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.360 ms - -[0m
+[0mGET /signup [32m200[0m 11.631 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.756 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.168 ms - -[0m
+[0mPOST /signup [36m302[0m 258.768 ms - 42[0m
+[0mGET /author/tours [32m200[0m 25.869 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.449 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.344 ms - -[0m
+[0mGET /author/tours/new [32m200[0m 26.897 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.468 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.892 ms - -[0m
+[0mPOST /author/tours [31m500[0m 25.575 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.450 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.449 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+TourMarket running on http://localhost:3000
+MongoDB connected
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+TourMarket running on http://localhost:3000
+MongoDB connected
+[0mGET / [32m200[0m 292.686 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.957 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.914 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 1.238 ms - -[0m
+[0mPOST /login [36m302[0m 276.561 ms - 35[0m
+[0mGET /author/tours [32m200[0m 39.759 ms - 2197[0m
+[0mPOST /author/tours [36m302[0m 13.380 ms - 48[0m
+[0mGET /author/tours?created=true [32m200[0m 33.312 ms - 2479[0m
+[0mGET / [32m200[0m 65.594 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.567 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.527 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.530 ms - -[0m
+[0mGET /tours/test-tour-no-geo-521231573 [32m200[0m 46.249 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.446 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.429 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.477 ms - -[0m
+[0mPOST /logout [36m302[0m 4.643 ms - 30[0m
+[0mGET / [32m200[0m 43.803 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.528 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.439 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.468 ms - -[0m
+[0mGET /login [32m200[0m 16.710 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.020 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.731 ms - -[0m
+[0mPOST /login [36m302[0m 258.302 ms - 30[0m
+[0mGET / [32m200[0m 42.897 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.469 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.078 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.534 ms - -[0m
+[0mGET / [36m304[0m 35.450 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.404 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.465 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.347 ms - -[0m
+[0mGET / [36m304[0m 44.396 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.575 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.929 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.413 ms - -[0m
+[0mGET / [36m304[0m 32.478 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.368 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.399 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.476 ms - -[0m
+[0mGET /me [36m304[0m 20.283 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.509 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.047 ms - -[0m
+[0mPOST /logout [36m302[0m 2.754 ms - 30[0m
+[0mGET / [32m200[0m 29.162 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.542 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.123 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.743 ms - -[0m
+[0mGET /login [32m200[0m 10.540 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.439 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.981 ms - -[0m
+[0mPOST /login [36m302[0m 251.545 ms - 42[0m
+[0mGET /author/tours [32m200[0m 20.438 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.447 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.066 ms - -[0m
+[0mGET /me [32m200[0m 20.124 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.470 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.865 ms - -[0m
+[0mGET / [32m200[0m 28.080 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.466 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.380 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.412 ms - -[0m
+[0mGET /author/tours [36m304[0m 20.990 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.385 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.599 ms - -[0m
+[0mGET /author/tours/new [36m304[0m 22.486 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.699 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.204 ms - -[0m
+[0mPOST /author/tours [36m302[0m 13.307 ms - 55[0m
+[0mGET /author/tours?created=true [32m200[0m 24.283 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.495 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.575 ms - -[0m
+[0mGET / [32m200[0m 30.905 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.566 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.437 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.390 ms - -[0m
+[0mPOST /logout [36m302[0m 2.741 ms - 30[0m
+[0mGET / [32m200[0m 28.025 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 1.196 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.248 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.447 ms - -[0m
+[0mGET /login [32m200[0m 9.691 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.454 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.202 ms - -[0m
+[0mPOST /login [36m302[0m 250.259 ms - 30[0m
+[0mGET / [32m200[0m 30.503 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.852 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.250 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.481 ms - -[0m
+[0mGET /tours/test-tour [32m200[0m 27.167 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.598 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.027 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.395 ms - -[0m
+[0mPOST /tours/6a11b9c72f22f7b35331aedc/register [36m302[0m 15.130 ms - 61[0m
+[0mGET /tours/test-tour?registered=true [32m200[0m 28.151 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.786 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.331 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.405 ms - -[0m
+[0mGET /me [32m200[0m 23.992 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.417 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.869 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.556 ms - -[0m
+[0mGET /me [36m304[0m 24.568 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.530 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.375 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.481 ms - -[0m
+[0mPOST /logout [36m302[0m 2.600 ms - 30[0m
+[0mGET / [32m200[0m 28.871 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.407 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.264 ms - -[0m
+[0mGET /img/tours/default-tour.svg [36m304[0m 0.470 ms - -[0m
+[0mGET /login [32m200[0m 10.400 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.445 ms - -[0m
+[0mGET /js/app.js [36m304[0m 0.331 ms - -[0m
+[0mPOST /login [36m302[0m 248.147 ms - 42[0m
+[0mGET /author/tours [32m200[0m 26.636 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.534 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.585 ms - -[0m
+[0mGET /author/tours [36m304[0m 27.380 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.440 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.143 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+TourMarket running on http://localhost:3000
+MongoDB connected
+[0mGET /author/tours [36m304[0m 294.336 ms - -[0m
+[0mGET /js/app.js [36m304[0m 1.836 ms - -[0m
+[0mGET /css/styles.css [36m304[0m 0.452 ms - -[0m
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m

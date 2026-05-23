@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Default tour image">
+  <rect width="1200" height="800" fill="#d8eee7"/>
+  <path d="M0 555 220 340l155 145 245-270 285 315 160-170 135 195v245H0Z" fill="#0f8b6f"/>
+  <path d="M0 635 280 455l180 120 260-190 260 210 220-130v335H0Z" fill="#096752"/>
+  <circle cx="960" cy="150" r="78" fill="#f1a93b"/>
+  <path d="M0 695h1200v105H0Z" fill="#17211e" opacity=".16"/>
+</svg>

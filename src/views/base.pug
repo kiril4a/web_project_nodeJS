@@ -1,0 +1,33 @@
+doctype html
+html(lang='uk')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1.0')
+    title #{title} | TourMarket
+    link(rel='stylesheet' href='/css/styles.css')
+  body
+    header.header
+      a.logo(href='/') TourMarket
+      form.header-search(action='/' method='GET')
+        input(type='search' name='search' placeholder='Пошук туру або міста' value=(query && query.search ? query.search : ''))
+        button(type='submit') Знайти
+      nav.nav
+        if user
+          span.nav-user #{user.name}
+          if user.role === 'author' || user.role === 'admin'
+            a.nav-link(href='/author/tours') Мої тури
+          a.nav-link(href='/me') Кабінет
+          form.nav-form(action='/logout' method='POST')
+            button.nav-button(type='submit') Вийти
+        else
+          a.nav-link(href='/login') Увійти
+          a.nav-link.nav-link-primary(href='/signup') Реєстрація
+
+    main.main
+      block content
+
+    footer.footer
+      span TourMarket
+      span Навчальний Node.js + Express + MongoDB проєкт
+
+    script(src='/js/app.js')

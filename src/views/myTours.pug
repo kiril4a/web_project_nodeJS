@@ -1,0 +1,38 @@
+extends base
+
+block content
+  section.page-head
+    div
+      p.kicker Авторський кабінет
+      h1 Мої тури
+    a.button.button-primary(href='/author/tours/new') Додати тур
+
+  if created
+    div.notice.success Тур опубліковано.
+
+  if tours.length
+    section.tour-table
+      each tour in tours
+        article.author-tour
+          div
+            h2
+              a(href=`/tours/${tour.slug}`)= tour.title
+            p #{tour.city} · #{tour.startDate.toLocaleDateString('uk-UA')} · #{tour.price} грн
+          span.badge #{tour.maxGroupSize} місць
+  else
+    div.empty-state
+      h2 Ти ще не додав тури
+      p Натисни "Додати тур", заповни форму і тур з'явиться на головній.
+
+  section.page-subsection
+    h2 Записи на мої тури
+    if bookings.length
+      div.booking-table
+        each booking in bookings
+          div.booking-row
+            span= booking.user.name
+            span= booking.user.email
+            span= booking.tour.title
+            span= booking.createdAt.toLocaleDateString('uk-UA')
+    else
+      p.muted Поки що ніхто не записався.

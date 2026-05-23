@@ -1,0 +1,70 @@
+extends base
+
+block content
+  - const cover = tour.coverImage && tour.coverImage.startsWith('http') ? tour.coverImage : `/img/tours/${tour.coverImage || 'default-tour.svg'}`;
+  article.tour-detail
+    div.tour-hero
+      img(src=cover alt=tour.title)
+      div.tour-hero-info
+        span.badge= tour.city
+        h1= tour.title
+        p= tour.summary
+
+    if registered
+      div.notice.success Ти успішно записався на тур.
+
+    div.detail-layout
+      section.detail-main
+        h2 Опис
+        if tour.description
+          p.preline= tour.description
+        else
+          p Автор ще не додав повний опис.
+
+        if tour.images && tour.images.length
+          h2 Фото
+          div.photo-strip
+            each image in tour.images
+              - const src = image.startsWith('http') ? image : `/img/tours/${image}`;
+              img(src=src alt=tour.title)
+
+      aside.detail-panel
+        div.price-box
+          span.label Ціна
+          strong #{tour.price} грн
+        dl.detail-list
+          div
+            dt Дата початку
+            dd= tour.startDate.toLocaleDateString('uk-UA')
+          div
+            dt Дата завершення
+            dd= tour.endDate.toLocaleDateString('uk-UA')
+          div
+            dt Тривалість
+            dd #{tour.durationDays} дн.
+          div
+            dt Вікове обмеження
+            dd #{tour.minAge}+
+          div
+            dt Вільні місця
+            dd #{available} з #{tour.maxGroupSize}
+          div
+            dt Складність
+            dd= tour.difficulty
+          div
+            dt Автор
+            dd= tour.author.name
+
+        if user
+          if user.role === 'user' || user.role === 'admin'
+            if hasBooking
+              div.notice Ти вже записаний на цей тур.
+            else if available <= 0
+              div.notice На цей тур вже немає місць.
+            else
+              form(action=`/tours/${tour.id}/register` method='POST')
+                button.button.button-primary.button-full(type='submit') Записатися на тур
+          else if user.role === 'author'
+            div.notice Автори можуть додавати тури, але запис робиться з акаунта користувача.
+        else
+          a.button.button-primary.button-full(href='/login') Увійти, щоб записатися
